@@ -1,0 +1,52 @@
+{
+  "title": "Professional Introduction Vocabulary",
+  "categories": [
+    {
+      "name": "Verbs",
+      "items": [
+        { "word": "specialize in", "ipa": "—", "meaning": "to focus on a specific area or field", "example": "I specialize in backend development." },
+        { "word": "have experience in", "ipa": "—", "meaning": "to have worked with or practiced something before", "example": "I have experience in building REST APIs." },
+        { "word": "contribute to", "ipa": "—", "meaning": "to take part in something and help it succeed", "example": "I contribute to architecture decisions." },
+        { "word": "support", "ipa": "—", "meaning": "to help a system, team, or users function properly", "example": "I support internal tools and services." },
+        { "word": "focus on", "ipa": "—", "meaning": "to give most of your attention and effort to something", "example": "I focus on performance and scalability." },
+        { "word": "be comfortable with", "ipa": "—", "meaning": "to feel confident using or working with something", "example": "I’m comfortable with Docker and CI/CD pipelines." },
+        { "word": "improve", "ipa": "—", "meaning": "to make something better", "example": "I improve code quality and performance." },
+        { "word": "be responsible for", "ipa": "—", "meaning": "to be in charge of something", "example": "I’m responsible for maintaining the API layer." }
+      ]
+    },
+    {
+      "name": "Nouns",
+      "items": [
+        { "word": "background", "ipa": "—", "meaning": "your previous education and professional experience", "example": "My background is in web development." },
+        { "word": "responsibility", "ipa": "—", "meaning": "a task or duty that you must take care of", "example": "My main responsibility is building UI components." },
+        { "word": "strength", "ipa": "—", "meaning": "something you do well", "example": "One of my strengths is writing clean code." },
+        { "word": "focus", "ipa": "—", "meaning": "the main area you concentrate on", "example": "My current focus is improving system stability." },
+        { "word": "scope", "ipa": "—", "meaning": "the range or limits of a task or project", "example": "The scope of this task includes refactoring the auth module." },
+        { "word": "expertise", "ipa": "—", "meaning": "a high level of knowledge or skill in a specific area", "example": "I have expertise in frontend architecture." },
+        { "word": "ownership", "ipa": "—", "meaning": "taking full responsibility for something", "example": "I take ownership of the deployment process." }
+      ]
+    },
+    {
+      "name": "Adjectives",
+      "items": [
+        { "word": "reliable", "ipa": "—", "meaning": "someone who can be trusted to do their job well", "example": "I try to be reliable and meet deadlines." },
+        { "word": "detail-oriented", "ipa": "—", "meaning": "careful about small details", "example": "I’m detail-oriented when reviewing pull requests." },
+        { "word": "proactive", "ipa": "—", "meaning": "acting before problems become serious", "example": "I’m proactive and fix issues early." },
+        { "word": "curious", "ipa": "—", "meaning": "interested in learning and exploring new ideas", "example": "I’m curious about new technologies." },
+        { "word": "user-focused", "ipa": "—", "meaning": "thinking about user needs and experience", "example": "I take a user-focused approach to product decisions." },
+        { "word": "quality-driven", "ipa": "—", "meaning": "caring strongly about correctness and high standards", "example": "I’m quality-driven and value clean architecture." },
+        { "word": "performance-minded", "ipa": "—", "meaning": "paying attention to speed and efficiency", "example": "I’m performance-minded when optimizing backend services." }
+      ]
+    },
+    {
+      "name": "Phrases",
+      "items": [
+        { "word": "My background is in...", "ipa": "—", "meaning": "used to describe your main area of experience", "example": "My background is in data engineering." },
+        { "word": "My main responsibility is...", "ipa": "—", "meaning": "used to describe what you are mainly in charge of", "example": "My main responsibility is maintaining the payment system." },
+        { "word": "Currently, I’m working on...", "ipa": "—", "meaning": "used to describe your current task or focus", "example": "Currently, I’m working on improving performance." },
+        { "word": "I’m focusing on...", "ipa": "—", "meaning": "used to describe what you are concentrating on now", "example": "I’m focusing on reducing technical debt." },
+        { "word": "One of my strengths is...", "ipa": "—", "meaning": "used to describe something you are good at", "example": "One of my strengths is writing maintainable code." }
+      ]
+    }
+  ]
+}
